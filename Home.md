@@ -5,5 +5,5 @@ Welcome to the test-project wiki!
 Base URL: https://hackathon-test-spring.herokuapp.com/
 
 * /api/newVisitor > **count:int** > _Returns the number of visits_
-* /api/visits/new {"count": N}
-* /api/visits/all [{}, ....]
+* /api/visits/new `{"count": 32}`
+* /api/visits/all `[{"id":1,"dateTime":"2021-04-18T15:56:33.680599"},{"id":2,......]`
