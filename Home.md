@@ -11,3 +11,8 @@ Base URL: https://hackathon-test-spring.herokuapp.com/
 Wrapped in object:
 * /api/model/visits/{id} `{"id":4,"dateTime":"2021-04-18T14:01:21.681","_links":{"self":{"href":"https://hackathon-test-s.....`
 * /api/model/visits/all `{"_embedded":{"visitEntityList":[{"id":1,"dateTime":"2021-04-18T13:5.....`
+
+| Method | Route | Query body | Response body | Failure |
+|-|-|-|-|-|
+|POST|`/register`|{username: string, password: string}|{token: string}| HTTP 422 Unprocessable Entity
+|POST|`/authenticate`|{username: string, password: string}|{token: string}| HTTP 401
