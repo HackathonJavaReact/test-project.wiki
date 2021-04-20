@@ -14,6 +14,6 @@ Wrapped in object:
 
 | Method | Route | Query body | Header |Response body | Failure |
 |-|-|-|-|-|-|
-|POST|`/register`|{username: string, password: string}|{token: string}| HTTP 422 Unprocessable Entity
-|POST|`/authenticate`|{username: string, password: string}|{token: string}| HTTP 401
-|GET|`/api/authenticated/me`|{username: string, password: string}|{username : string, email : string}| HTTP 401
+|POST|`/register`|{username: string, password: string} | None |{token: string}| HTTP 422 Unprocessable Entity
+|POST|`/authenticate`|{username: string, password: string}| None |{token: string}| HTTP 401
+|GET|`/api/authenticated/me`|{username: string, password: string}| Authaurization : Bearer {token} |{username : string, email : string}| HTTP 401
