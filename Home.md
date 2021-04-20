@@ -16,3 +16,4 @@ Wrapped in object:
 |-|-|-|-|-|
 |POST|`/register`|{username: string, password: string}|{token: string}| HTTP 422 Unprocessable Entity
 |POST|`/authenticate`|{username: string, password: string}|{token: string}| HTTP 401
+|GET|`/me`|{username: string, password: string}|{username : string, email : string}| HTTP 401
