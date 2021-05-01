@@ -20,7 +20,7 @@ Welcome to the test-project wiki!
   * /register - `JSON {username : string, password : string, email : string} | POST`
   * /isAuthenticated `Header 'Authorization : <token>' | GET`
 
-** Gateway API **
+**Gateway API**
 *https://api-gateway-hackathon.herokuapp.com
   * /api/authenticationService
       * /authenticate - `JSON {username : string, password : string} | POST`
