@@ -16,6 +16,6 @@ Welcome to the test-project wiki!
 
 **Authentication API**
 * https://authentication-api-hackathon.herokuapp.com/
-  * /authenticate - `JSON {username : string, password : string}`
-  * /register
-  * /isAuthenticated
+  * /authenticate - `JSON {username : string, password : string} | POST`
+  * /register - `JSON {username : string, password : string, email : string} | POST`
+  * /isAuthenticated `Header 'Authorization : <token>' | GET`
