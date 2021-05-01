@@ -13,3 +13,9 @@ Welcome to the test-project wiki!
 ### Micro-services paths:
  **Task API :**
 * api/tasks
+
+**Authentication API**
+* https://authentication-api-hackathon.herokuapp.com/
+  * /authenticate 
+  * /register
+  * /isAuthenticated
