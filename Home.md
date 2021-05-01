@@ -11,4 +11,5 @@ Welcome to the test-project wiki!
 
 
 ### Micro-services paths:
+ **Task API :**
 * api/tasks
