@@ -10,3 +10,5 @@ Welcome to the test-project wiki!
 *    psql local : psql -h bwdayms7rjzrtih6ns0h-postgresql.services.clever-cloud.com -p 5432 -U uu77wk9urlaronkjh27e -d bwdayms7rjzrtih6ns0h
 
 
+### Micro-services paths:
+* api/tasks
