@@ -12,7 +12,7 @@ Welcome to the test-project wiki!
 
 ### Micro-services paths:
 **Task API :**
-*https:///api/tasks
+*https://task-api-hackathon.herokuapp.com/tasks
   * / -  `JSON [Task : List] | GET`
   * / - `JSON {name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss, userId: number} | POST`
   * /{id} - `JSON {name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss, userId: number} | GET`
