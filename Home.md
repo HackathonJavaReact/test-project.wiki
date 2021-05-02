@@ -14,8 +14,8 @@ Welcome to the test-project wiki!
 **Task API :**
 *https://task-api-hackathon.herokuapp.com/tasks
   * / -  `JSON [Task : List] | GET`
-  * / - `JSON {name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss, userId: number} | POST`
-  * /{id} - `JSON {name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss, userId: number} | GET`
+  * / - `JSON {name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss} | POST`
+  * /{id} - `JSON {name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss} | GET`
   * /ofuser/{userId} - `JSON [Task : List] | GET`
 
 **Authentication API**
@@ -23,6 +23,11 @@ Welcome to the test-project wiki!
   * /authenticate - `JSON {username : string, password : string} | POST`
   * /register - `JSON {username : string, password : string, email : string} | POST`
   * /isAuthenticated - `Header 'Authorization : <token>' | GET`
+
+**Composition API**
+*https://composition-api-hackathon.herokuapp.com*
+  * /users/tasks - `Header 'Authorization : <token>' return JSON {username : string, password : string} | GET`
+  * /task - `JSON {name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss} | POST`
 
 **Gateway API**
 * https://api-gateway-hackathon.herokuapp.com
@@ -33,6 +38,10 @@ Welcome to the test-project wiki!
  
   * /api/taskService
       * /tasks -  `JSON [Task : List] | GET`
-      * /tasks - `JSON {name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss, userId: number} | POST`
-      * /tasks/{id} - `JSON {name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss, userId: number} | GET`
+      * /tasks - `JSON {name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss} | POST`
+      * /tasks/{id} - `JSON {name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss} | GET`
       * /tasks/ofuser/{userId} -  `JSON [Task : List] | GET`
+
+   * /api/compose
+      * /users/tasks - `Header 'Authorization : <token>' return JSON {username : string, password : string} | GET`
+      * /task - `JSON {name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss} | POST`
