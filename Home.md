@@ -21,16 +21,16 @@ Welcome to the test-project wiki!
 * https://authentication-api-hackathon.herokuapp.com
   * /authenticate - `JSON {username : string, password : string} | POST`
   * /register - `JSON {username : string, password : string, email : string} | POST`
-  * /isAuthenticated `Header 'Authorization : <token>' | GET`
+  * /isAuthenticated - `Header 'Authorization : <token>' | GET`
 
 **Gateway API**
 * https://api-gateway-hackathon.herokuapp.com
   * /api/authenticationService
       * /authenticate - `JSON {username : string, password : string} | POST`
       * /register - `JSON {username : string, password : string, email : string} | POST`
-      * /isAuthenticated `Header 'Authorization : <token>' | GET`
+      * /isAuthenticated - `Header 'Authorization : <token>' | GET`
  
   * /api/taskService
-        * / -  `JSON [Task : List] | GET`
-        * / - `JSON {name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss} | POST`
-        * /{id} `JSON {name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss} | GET`
+      * / -  `JSON [Task : List] | GET`
+      * / - `JSON {name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss} | POST`
+      * /{id} - `JSON {name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss} | GET`
