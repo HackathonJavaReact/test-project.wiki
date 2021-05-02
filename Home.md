@@ -31,6 +31,6 @@ Welcome to the test-project wiki!
       * /isAuthenticated - `Header 'Authorization : <token>' | GET`
  
   * /api/taskService
-      * / -  `JSON [Task : List] | GET`
-      * / - `JSON {name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss} | POST`
+      * /tasks -  `JSON [Task : List] | GET`
+      * /tasks - `JSON {name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss} | POST`
       * /{id} - `JSON {name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss} | GET`
