@@ -14,8 +14,9 @@ Welcome to the test-project wiki!
 **Task API :**
 *https:///api/tasks
   * / -  `JSON [Task : List] | GET`
-  * / - `JSON {name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss} | POST`
-  * /{id} - `JSON {name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss} | GET`
+  * / - `JSON {name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss, userId: number} | POST`
+  * /{id} - `JSON {name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss, userId: number} | GET`
+  * /ofuser/{userId} - `JSON [Task : List] | GET`
 
 **Authentication API**
 * https://authentication-api-hackathon.herokuapp.com
@@ -34,3 +35,4 @@ Welcome to the test-project wiki!
       * /tasks -  `JSON [Task : List] | GET`
       * /tasks - `JSON {name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss} | POST`
       * /tasks/{id} - `JSON {name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss} | GET`
+      * /tasks/ofuser/{userId} -  `JSON [Task : List] | GET`
