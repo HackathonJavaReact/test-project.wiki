@@ -25,7 +25,7 @@ Welcome to the test-project wiki!
   * /isAuthenticated - `Header 'Authorization : <token>' | GET`
 
 **Composition API**
-*https://composition-api-hackathon.herokuapp.com*
+*https://composition-api-hackathon.herokuapp.com
   * /users/tasks - `Header 'Authorization : <token>' return JSON {username : string, password : string} | GET`
   * /task - `JSON {name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss} | POST`
 
