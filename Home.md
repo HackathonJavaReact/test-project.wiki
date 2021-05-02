@@ -13,7 +13,7 @@ Welcome to the test-project wiki!
 ### Micro-services paths:
 **Task API :**
 *https:///api/tasks
-  * / - `JSON _return_ [Task : List] | GET`
+  * / - `JSON _return _[Task : List] | GET`
   * / - `JSON _body_ {name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss} | POST`
   * /{id} ``
 
