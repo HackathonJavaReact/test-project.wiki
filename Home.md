@@ -33,4 +33,4 @@ Welcome to the test-project wiki!
   * /api/taskService
       * /tasks -  `JSON [Task : List] | GET`
       * /tasks - `JSON {name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss} | POST`
-      * /{id} - `JSON {name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss} | GET`
+      * /tasks/{id} - `JSON {name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss} | GET`
