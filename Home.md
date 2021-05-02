@@ -15,7 +15,7 @@ Welcome to the test-project wiki!
 *https:///api/tasks
   * / -  `JSON [Task : List] | GET`
   * / - `JSON {name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss} | POST`
-  * /{id} `JSON {name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss} | GET`
+  * /{id} - `JSON {name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss} | GET`
 
 **Authentication API**
 * https://authentication-api-hackathon.herokuapp.com
