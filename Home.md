@@ -11,8 +11,11 @@ Welcome to the test-project wiki!
 
 
 ### Micro-services paths:
- **Task API :**
-* /api/tasks
+**Task API :**
+*https:///api/tasks
+  * / - `JSON _return _ [Task : List] | GET`
+  * / - `JSON _body _ {name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss} | POST`
+  * /{id} ``
 
 **Authentication API**
 * https://authentication-api-hackathon.herokuapp.com
