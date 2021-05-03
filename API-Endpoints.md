@@ -163,12 +163,12 @@
 <br/>
 <br/>
 
-<h2>API Authentication | https://task-api-hackathon.herokuapp.com</h2>
+<h2>API Tasks| https://task-api-hackathon.herokuapp.com</h2>
 
 <table>
     <thead>
         <tr>
-            <th colspan="4">Authentication endpoints</th>
+            <th colspan="4">Tasksendpoints</th>
         </tr>
     </thead>
     <tbody>
@@ -206,6 +206,39 @@
             <td></td>
             <td></td>
             <td>JSON [Task : List]</td>
+        </tr>
+    </tbody>
+</table>
+
+<h2>API Composition| https://composition-api-hackathon.herokuapp.com</h2>
+
+<table>
+    <thead>
+        <tr>
+            <th colspan="4">Composition endpoints</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <th>Endpoint</th>
+            <th>Method</th>
+            <th>Header</th>
+            <th>Body</th>
+            <th>Response</th>
+        </tr>
+         <tr>
+            <td>/user/tasks</td>
+            <td>GET</td>
+            <td>Authorization : Bearer ${token}</td>
+            <td></td>
+            <td>{username : string, password : string}</td>
+        </tr>
+        <tr>
+            <td>/task</td>
+            <td>POST</td>
+            <td></td>
+            <td>{name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss}</td>
+            <td>{name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss}</td>
         </tr>
     </tbody>
 </table>
