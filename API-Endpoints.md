@@ -1,7 +1,4 @@
-<h1>API Endpoints</h1>
 
-
-***
 <h2>API Gateway | https://api-gateway-hackathon.herokuapp.com</h2>
 
 > <h4>Authentication</h4>
