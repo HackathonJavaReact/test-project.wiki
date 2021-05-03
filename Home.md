@@ -26,7 +26,7 @@ Welcome to the test-project wiki!
 
 **Composition API**
 * https://composition-api-hackathon.herokuapp.com
-  * /users/tasks - `Header 'Authorization : <token>' return JSON {username : string, password : string} | GET`
+  * /user/tasks - `Header 'Authorization : <token>' return JSON {username : string, password : string} | GET`
   * /task - `JSON {name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss} | POST`
 
 **Gateway API**
@@ -43,5 +43,5 @@ Welcome to the test-project wiki!
       * /tasks/ofuser/{userId} -  `JSON [Task : List] | GET`
 
    * /api/compose
-      * /users/tasks - `Header 'Authorization : <token>' return JSON {username : string, password : string} | GET`
+      * /user/tasks - `Header 'Authorization : <token>' return JSON {username : string, password : string} | GET`
       * /task - `JSON {name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss} | POST`
