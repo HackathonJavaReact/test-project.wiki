@@ -93,7 +93,7 @@
 <table>
     <thead>
         <tr>
-            <th colspan="4">/api/taskService</th>
+            <th colspan="4">/api/compose</th>
         </tr>
     </thead>
     <tbody>
