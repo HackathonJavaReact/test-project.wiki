@@ -221,6 +221,9 @@
     </tbody>
 </table>
 
+<br/>
+<br/>
+
 <h2>API Composition| https://composition-api-hackathon.herokuapp.com</h2>
 
 <table>
