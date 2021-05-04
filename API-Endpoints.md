@@ -46,6 +46,13 @@
             <td>{username : string, password : string}</td>
             <td>{id : int, username : string, email : string}</td>
         </tr>
+        <tr>
+            <td>/isAuthenticated</td>
+            <td>GET</td>
+            <td></td>
+            <td></td>
+            <td>boolean</td>
+        </tr>
     </tbody>
 </table>
 
@@ -167,6 +174,13 @@
             <td></td>
             <td>{username : string, password : string}</td>
             <td>{id : int, username : string, email : string}</td>
+        </tr>
+        <tr>
+            <td>/isAuthenticated</td>
+            <td>GET</td>
+            <td></td>
+            <td></td>
+            <td>boolean</td>
         </tr>
     </tbody>
 </table>
