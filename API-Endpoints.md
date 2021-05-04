@@ -39,6 +39,13 @@
             <td></td>
             <td>boolean</td>
         </tr>
+        <tr>
+            <td>/getUser</td>
+            <td>GET</td>
+            <td></td>
+            <td>{username : string, password : string}</td>
+            <td>{id : int, username : string, email : string}</td>
+        </tr>
     </tbody>
 </table>
 
@@ -153,6 +160,13 @@
             <td></td>
             <td></td>
             <td>boolean</td>
+        </tr>
+        <tr>
+            <td>/getUser</td>
+            <td>GET</td>
+            <td></td>
+            <td>{username : string, password : string}</td>
+            <td>{id : int, username : string, email : string}</td>
         </tr>
     </tbody>
 </table>
