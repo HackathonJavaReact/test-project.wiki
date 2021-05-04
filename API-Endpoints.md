@@ -165,7 +165,7 @@
 <table>
     <thead>
         <tr>
-            <th colspan="4">Tasksendpoints</th>
+            <th colspan="4">Tasks endpoints</th>
         </tr>
     </thead>
     <tbody>
