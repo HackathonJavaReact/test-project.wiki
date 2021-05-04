@@ -245,7 +245,7 @@
             <td>GET</td>
             <td>Authorization : Bearer ${token}</td>
             <td></td>
-            <td>{username : string, password : string}</td>
+            <td>[{name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss}]</td>
         </tr>
         <tr>
             <td>/task</td>
