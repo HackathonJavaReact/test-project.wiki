@@ -121,7 +121,7 @@
         <tr>
             <td>/task</td>
             <td>POST</td>
-            <td></td>
+            <td>Authorization : Bearer ${token}</td>
             <td>{name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss}</td>
             <td>{name : string, start : yyyy-MM-dd HH:mm:ss, end : yyyy-MM-dd HH:mm:ss}</td>
         </tr>
